@@ -1,0 +1,36 @@
+# Deploys docs/privacy to GitHub Pages after the owner enables Pages
+# (Settings → Pages → Source: GitHub Actions). Does not publish by itself
+# until Pages is turned on for this repository.
+name: Deploy privacy policies
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/privacy/**'
+      - '.github/workflows/privacy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs/privacy
+      - id: deployment
+        uses: actions/deploy-pages@v4
