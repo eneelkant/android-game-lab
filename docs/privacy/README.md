@@ -1,27 +1,12 @@
-# Privacy policy pages (not published yet)
+# Published game privacy policies
 
-Static HTML for each game under this folder. Suitable for GitHub Pages or any static HTTPS host.
+These four policy pages are live on GitHub Pages over HTTPS. GitHub Pages publishes the repository `docs` folder from `main`, so the public pages are under `/privacy/`.
 
-**Do not claim these pages are live.** In-app and listing placeholders remain `PRIVACY_POLICY_URL_PENDING_HOSTING` until a real HTTPS URL is verified.
+- SI-001 Bubble Comet: https://eneelkant.github.io/android-game-lab/privacy/si-001-bubble-comet.html
+- SI-002 Slice Rush: https://eneelkant.github.io/android-game-lab/privacy/si-002-slice-rush.html
+- SI-003 Jungle Run: https://eneelkant.github.io/android-game-lab/privacy/si-003-jungle-run.html
+- SI-004 Markline: https://eneelkant.github.io/android-game-lab/privacy/si-004-markline.html
 
-**GitHub Pages status:** Not confirmed live from this lab environment (Pages API Forbidden / not configured). Workflow file: `.github/workflows/privacy-pages.yml`.
-
-## Exact owner steps to publish (GitHub Actions)
-
-1. Commit and push `docs/privacy/` and `.github/workflows/privacy-pages.yml` to `main` when you are ready (this agent run does **not** push).
-2. Open the GitHub repo → **Settings** → **Pages**.
-3. Under **Build and deployment** → **Source**, choose **GitHub Actions**.
-4. Open the **Actions** tab → run workflow **Deploy privacy policies** (or push a change under `docs/privacy/`).
-5. When the workflow succeeds, copy the Pages site URL from the deployment summary (typically `https://<owner>.github.io/<repo>/`).
-6. Verify each policy loads over HTTPS, for example:
-   - `…/si-001-bubble-comet.html`
-   - `…/si-002-slice-rush.html`
-   - `…/si-003-jungle-run.html`
-   - `…/si-004-markline.html`
-7. Only after those URLs work, replace `PRIVACY_POLICY_URL_PENDING_HOSTING` in:
-   - SI-001 `app/src/main/res/values/strings.xml` → `privacy_url`
-   - SI-002 / SI-003 `strings.xml` → `privacy_url`
-   - SI-004 `lib/constants/settings.dart` → `privacyPolicyUrl`
-8. Use the same URLs in Play Console → App content → Privacy policy.
+Use each matching URL in the app's public Play Store listing and in the app-specific AdMob privacy settings. The repository policy workflow is unnecessary while Pages is configured to publish directly from `main /docs`.
 
 Contact on these pages: Neelkant Ekbote · neelkantone@gmail.com · +91-9663366828 (support/privacy only).

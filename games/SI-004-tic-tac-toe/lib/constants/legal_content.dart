@@ -31,33 +31,21 @@ class LegalInfoPage {
 class LegalContent {
   LegalContent._();
 
-  static const String _loremText = '''
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce aliquet vulputate tincidunt. Etiam pharetra auctor massa in aliquet. Curabitur a elit ut mauris ullamcorper pulvinar. Phasellus maximus tellus dui, id iaculis lectus fermentum nec. Aliquam odio erat, porttitor vel luctus id, sollicitudin non tortor. Vestibulum neque est, semper vel dui eu, varius aliquam ante. Donec mollis magna sed metus vestibulum consequat. Ut aliquam vulputate ligula, non cursus nibh gravida vitae. Phasellus tellus tellus, accumsan eget tortor laoreet, molestie mollis nisl.
-
-Donec molestie semper nibh in efficitur. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Suspendisse dignissim, ex ac iaculis pulvinar, sem nisi scelerisque justo, pulvinar pellentesque ex mi bibendum urna. Quisque ac commodo justo. Integer ut dignissim lectus. Donec a elementum dolor. Vivamus eu nunc vitae mi iaculis imperdiet.
-
-Ut ullamcorper risus leo, sit amet dictum magna consequat id. Cras eros leo, ullamcorper a vehicula sed, suscipit nec mi. Donec facilisis, urna eu placerat condimentum, nisi quam tincidunt ex, ac auctor nisi metus vel tellus. Curabitur aliquam felis ut ex facilisis eleifend. Mauris dapibus consectetur eros, id venenatis risus pretium eget. Proin sit amet egestas odio. Vivamus interdum, enim nec egestas vulputate, purus dui convallis velit, eu elementum massa nibh at nulla. Morbi ullamcorper accumsan ipsum, id pulvinar purus ultrices vel. In vehicula ultrices diam sit amet dapibus. Integer arcu diam, luctus nec urna eu, iaculis tempor arcu. Sed sit amet pulvinar arcu, eget consequat ante. Curabitur nunc ante, venenatis at tellus eu, euismod vulputate lectus. Vivamus finibus arcu nulla.
-
-Proin mollis ullamcorper nibh et viverra. Nullam iaculis leo et erat commodo pretium. Phasellus ut sapien vel dui mattis vulputate. Duis non volutpat elit. Nulla vitae mi metus. Donec euismod vulputate risus, ac maximus erat maximus quis. Nullam molestie eget orci ac accumsan. Proin tortor lectus, ultrices id tortor vel, mollis faucibus enim. Proin augue ante, mollis id libero eget, ultrices auctor augue. Nam lacinia dapibus dui, nec bibendum lacus pharetra sit amet.
-
-Maecenas ut diam urna. Sed consectetur ipsum nec tempus facilisis. Proin gravida est lectus, vel sagittis lorem porta non. Maecenas id tempus ex. Integer ullamcorper, lacus sed interdum imperdiet, purus tellus dapibus ipsum, sed auctor dui dolor at lorem.
-
-Sed non placerat erat. Nullam diam purus, cursus vitae sapien et, ultrices molestie eros. Aliquam eleifend sem libero, et facilisis tellus sagittis id. Aliquam faucibus, enim ut fermentum aliquam, arcu nunc mollis justo, in pulvinar ante nisl nec ex. Morbi vel eros non tellus tincidunt sagittis. Sed massa felis, finibus non placerat a, pharetra sit amet massa. Proin ornare magna vitae risus accumsan, vel sagittis nisl finibus. Sed sit amet finibus magna. Proin fringilla risus sit amet velit auctor, sit amet faucibus tellus scelerisque.''';
-
   static const LegalInfoPage contactUs = LegalInfoPage(
     titleKey: 'contactUs',
     body:
-        'For any kind of queries related to products, orders or services feel free to contact us on our official email address or phone number as given below :',
+        'For support about ${AppSettings.appName}, contact the publisher below. '
+        'The phone number is provided for support contact only.',
     contactItems: [
-      LegalContactItem(
-        type: LegalContactType.phone,
-        label: 'Call',
-        value: AppSettings.supportPhone,
-      ),
       LegalContactItem(
         type: LegalContactType.email,
         label: 'Email',
         value: AppSettings.supportEmail,
+      ),
+      LegalContactItem(
+        type: LegalContactType.phone,
+        label: 'Phone',
+        value: AppSettings.supportPhone,
       ),
     ],
   );
@@ -65,19 +53,41 @@ Sed non placerat erat. Nullam diam purus, cursus vitae sapien et, ultrices moles
   static const LegalInfoPage aboutUs = LegalInfoPage(
     titleKey: 'aboutUs',
     body: '''
-Welcome to Tic Toc Toe
+Welcome to ${AppSettings.appName}.
 
-Made by WRTeam
+Publisher: ${AppSettings.publisherName}
+Offline play: local AI and pass-and-play. Online/cloud features stay disabled until an owner-controlled backend is confirmed.
 ''',
   );
 
   static const LegalInfoPage termsAndConditions = LegalInfoPage(
     titleKey: 'termsAndConditions',
-    body: _loremText,
+    body: '''
+Terms of Use — ${AppSettings.appName}
+
+By using this app you agree to play fairly and not misuse the service. The game is provided as-is for entertainment. Optional advertising may appear via Google AdMob. In-app purchases, if enabled later under an owner-controlled store listing, are subject to Google Play’s payment terms.
+
+Publisher: ${AppSettings.publisherName}
+Support: ${AppSettings.supportEmail}
+''',
   );
 
   static const LegalInfoPage privacyPolicy = LegalInfoPage(
     titleKey: 'privacyPolicy',
-    body: _loremText,
+    body: '''
+Privacy Policy — ${AppSettings.appName}
+
+Publisher: ${AppSettings.publisherName}
+Email: ${AppSettings.supportEmail}
+
+What this offline build does:
+- Stores local preferences on device (guest/language/sound/settings).
+- May load Google AdMob ads. While production ads are not confirmed for live serving, the app requests Google sample/test ad units. AdMob may process advertising identifiers and standard ad-request data when ads load.
+- Does not initialize Firebase Auth, Realtime Database, Storage, or App Check while offline mode is enabled.
+
+Full privacy policy: ${AppSettings.privacyPolicyUrl}
+
+Contact ${AppSettings.supportEmail} for privacy questions. Phone support: ${AppSettings.supportPhone}.
+''',
   );
 }
