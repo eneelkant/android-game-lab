@@ -1,27 +1,21 @@
 <resources>
-    <string name="app_name">Jungle Run: Jungle Adventure</string>
+    <string name="app_name">Game</string>
 
-    <!-- Fail-safe: keep testing until AdMob app review + Play listing link allow live serving. -->
-    <bool name="is_testing">false</bool>
-    <bool name="ads_production_ready">false</bool>
-    <string name="admob_app_id" translatable="false">ca-app-pub-3961617065020778~5406753118</string>
+    <bool name="is_testing">true</bool>
 
     <bool name="enable_banner">true</bool>
         <bool name="banner_at_bottom">false</bool>
         <bool name="banner_not_overlap">false</bool>
-        <string name="id_banner">ca-app-pub-3961617065020778/6628335446</string>
+        <string name="id_banner">ca-app-pub-3940256099942544/6300978111</string>
 
     <bool name="enable_inter">true</bool>
-        <string name="id_inter">ca-app-pub-3961617065020778/8153490902</string>
+        <string name="id_inter">ca-app-pub-3940256099942544/1033173712</string>
 
     <bool name="enable_gdpr">true</bool>
         <bool name="under_age">false</bool>
-        <!-- Published HTTPS privacy policy. -->
         <string name="privacy_url">https://eneelkant.github.io/android-game-lab/privacy/si-003-jungle-run.html</string>
         <string name="privacy_policy">Privacy Policy</string>
-        <string name="privacy_email">neelkantone@gmail.com</string>
-        <string name="privacy_publisher">Neelkant Ekbote</string>
-        <string name="privacy_owner_pending">Privacy Policy for Jungle Run: Jungle Adventure&#10;&#10;Publisher: Neelkant Ekbote&#10;Email: neelkantone@gmail.com&#10;&#10;This app is an offline jungle runner. It may show ads via Google AdMob, which can use the advertising ID and standard ad-request data. Game settings stay on the device. A full public policy page is prepared under docs/privacy/ and must be hosted before Play submission.&#10;&#10;Contact the publisher at the email above for privacy questions.</string>
+        <string name="privacy_email">gradlecode@outlook.com</string>
 
     <string name="share_description">Try this new game</string>
 

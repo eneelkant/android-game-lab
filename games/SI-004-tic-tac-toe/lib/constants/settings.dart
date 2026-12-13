@@ -4,38 +4,37 @@ import 'package:tic_tac_toe/data/models/more_game_model.dart';
 import 'package:tic_tac_toe/data/models/skin/skin_model.dart';
 
 class AppSettings {
-  /// Working Play title chosen after avoiding the close Grid Duel result.
-  /// This is not a trademark clearance.
-  static const String appName = 'Markline: Tic Tac Toe';
+  static const String appName = 'TicTacToe';
+
+  /// Public privacy policy hosted on GitHub Pages.
+  static const String privacyPolicyUrl = 'https://eneelkant.github.io/android-game-lab/privacy/si-004-markline.html';
 
   static const String defaultLanguageCode = 'en';
 
-  /// Contact Us / privacy support (public email). Phone is used only in the
-  /// Contact Us legal screen, not in gameplay UI.
-  static const String supportPhone = '+91-9663366828';
-  static const String supportEmail = 'neelkantone@gmail.com';
-  static const String publisherName = 'Neelkant Ekbote';
+  /// Shown on the Contact Us screen (see [LegalContent.contactUs]).
+  static const String supportPhone = '9876543210';
+  static const String supportEmail = 'abc@gmail.com';
 
-  /// Public HTTPS privacy policy used in the in-app privacy details.
-  static const String privacyPolicyUrl = 'https://eneelkant.github.io/android-game-lab/privacy/si-004-markline.html';
-
-  /// WebView games under "Play More Games". Thumbnails no longer point at the
-  /// unverified Firebase Storage bucket; icons fall back in the UI when empty.
+  /// WebView games surfaced under the "Play More Games" menu item.
+  /// Add an entry here to register a new game — no other changes needed.
   static const List<MoreGame> moreGames = [
     MoreGame(
       name: 'Hextris',
       url: 'https://hextris.io/',
-      image: '',
+      image:
+          'https://firebasestorage.googleapis.com/v0/b/tictact-a37a5.appspot.com/o/More%20game%20images%2Fhextris.webp?alt=media&token=302e901c-6c88-478f-bb0b-2736ed6e34ab',
     ),
     MoreGame(
       name: 'Clumsy Bird',
       url: 'https://ellisonleao.github.io/clumsy-bird/',
-      image: '',
+      image:
+          'https://firebasestorage.googleapis.com/v0/b/tictact-a37a5.appspot.com/o/More%20game%20images%2Fclumsy-bird-open-source-game.webp?alt=media&token=344ad51f-4ca5-40ae-b71e-0a863f51e9d4',
     ),
     MoreGame(
       name: 'Pacman',
       url: 'https://pacman.platzh1rsch.ch/',
-      image: '',
+      image:
+          'https://firebasestorage.googleapis.com/v0/b/tictact-a37a5.appspot.com/o/More%20game%20images%2Fpacman-html5-canvat.webp?alt=media&token=94941943-d863-4dbf-9467-a7fb53819c3f',
     ),
   ];
 
