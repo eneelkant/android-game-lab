@@ -19,6 +19,7 @@
         <activity
             android:exported="true"
             android:name="com.company.game.MainActivity"
+            android:screenOrientation="landscape"
             android:configChanges="orientation|screenSize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
