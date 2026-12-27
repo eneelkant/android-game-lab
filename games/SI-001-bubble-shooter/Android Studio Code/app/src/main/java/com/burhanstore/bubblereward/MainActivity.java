@@ -72,7 +72,7 @@ public class MainActivity extends AppCompatActivity {
         activity = this;
         Window window = getWindow();
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            window.setStatusBarColor(Color.parseColor("#A5C5FE"));
+            window.setStatusBarColor(Color.parseColor("#3DD6E8"));
         }
 
         setPointsText();

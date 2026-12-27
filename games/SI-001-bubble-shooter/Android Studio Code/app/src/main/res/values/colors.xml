@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <color name="colorPrimaryDark">#A5C5FE</color>
-    <color name="colorPrimary">#A5C5FE</color>
-    <color name="colorAccent">#131E2A</color>
-    <color name="new_color">#A5C5FE</color>
+    <color name="colorPrimaryDark">#3DD6E8</color>
+    <color name="colorPrimary">#FFF4E6</color>
+    <color name="colorAccent">#9B5CE8</color>
+    <color name="new_color">#FF6BA8</color>
 
     <color name="color1">#CDDC39</color>
     <color name="New_color1">#5D7195</color>

@@ -1,9 +1,14 @@
 var integration = {}
 
+integration._android = function () {
+    return (typeof Android !== 'undefined') ? Android : null;
+}
+
 integration.showBanner = function (){
     if(!integration.ads){
         try{
-            Android.showAndroidBanner()
+            var bridge = integration._android();
+            if (bridge) bridge.showAndroidBanner();
         }catch(e){
             console.log(e)
         }
@@ -14,7 +19,8 @@ integration.showBanner = function (){
 
 integration.hideBanner = function (){
 	try{
-		Android.hideAndroidBanner()
+		var bridge = integration._android();
+		if (bridge) bridge.hideAndroidBanner();
 	}catch(e){
 		console.log(e)
 	}
@@ -23,7 +29,8 @@ integration.hideBanner = function (){
 integration.showInterstitial = function (){
     if(!integration.ads){
         try{
-            Android.showAd()
+            var bridge = integration._android();
+            if (bridge) bridge.showAd();
         }catch(e){
             console.log(e)
         }
@@ -35,7 +42,8 @@ integration.showInterstitial = function (){
 integration.showRewardedAd = function(){
     if(!integration.ads){
         try{
-            Android.showRewardedAd()
+            var bridge = integration._android();
+            if (bridge) bridge.showRewardedAd();
         }catch(e){
             console.log(e)
         }
@@ -50,7 +58,8 @@ integration.rewarded = function(){
 
 integration.landscape = function (){
 	try{
-		Android.landscape()
+		var bridge = integration._android();
+		if (bridge) bridge.landscape();
 	}catch(e){
 		console.log(e)
 	}
@@ -58,7 +67,8 @@ integration.landscape = function (){
 
 integration.portrait = function (){
 	try{
-		Android.portrait()
+		var bridge = integration._android();
+		if (bridge) bridge.portrait();
 	}catch(e){
 		console.log(e)
 	}
@@ -66,7 +76,8 @@ integration.portrait = function (){
 
 integration.alert = function(txt){
     try{
-        Android.showAlert(txt)
+        var bridge = integration._android();
+        if (bridge) bridge.showAlert(txt);
     }catch(e){
         console.log(e)
     }
@@ -74,7 +85,8 @@ integration.alert = function(txt){
 
 integration.rateThisApp = function(){
     try{
-        Android.rateThisApp()
+        var bridge = integration._android();
+        if (bridge) bridge.rateThisApp();
     }catch(e){
         console.log(e)
     }
@@ -82,7 +94,8 @@ integration.rateThisApp = function(){
 
 integration.shareText = function(txt, title){
     try{
-        Android.shareText(txt, title)
+        var bridge = integration._android();
+        if (bridge) bridge.shareText(txt, title);
     }catch(e){
         console.log(e)
     }
@@ -90,7 +103,8 @@ integration.shareText = function(txt, title){
 
 integration.shareThisApp = function(txt, title){
     try{
-        Android.shareThisApp(txt, title)
+        var bridge = integration._android();
+        if (bridge) bridge.shareThisApp(txt, title);
     }catch(e){
         console.log(e)
     }
@@ -98,7 +112,8 @@ integration.shareThisApp = function(txt, title){
 
 integration.removeAds = function(){
     try{
-        Android.removeAds()
+        var bridge = integration._android();
+        if (bridge) bridge.removeAds();
     }catch(e){
         console.log(e)
     }
