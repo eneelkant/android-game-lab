@@ -34,7 +34,7 @@ class OfflineGame extends Game {
     player2 = Player(
         playerId: '1',
         skinX: DatabaseService.instance.activeSkin.skinX,
-        name: 'Dora',
+        name: 'Tiko',
         skinO: DatabaseService.instance.activeSkin.skinO,
         activeSkinType: 'X',
         playerProfile: AppIcons.dora1);

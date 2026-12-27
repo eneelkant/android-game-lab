@@ -54,7 +54,7 @@
         },
         {
           "-id": "GameGoalKey",
-          "en": "GOAL OF THE GAME:\nSLICE ALL INGREDIENTS!",
+          "en": "GOAL OF THE GAME:\nSLICE ALL THE BLOOPS!",
           "es": "!EL OBJETIVO DEL JUEGO CONSISTE EN TROCEAR TODOS LOS INGREDIENTES!",
           "de": "DAS ZIEL DES SPIELS:\nSCHNEIDE ALLE ZUTATEN!",
           "it": "OBIETTIVO DEL GIOCO:\nTAGLIA TUTTI GLI INGREDIENTI!",
@@ -74,7 +74,7 @@
         },
         {
           "-id": "Controls_textKey",
-          "en": "CONTROLS:\nSlice with your finger through each ingredient to chop it!",
+          "en": "CONTROLS:\nSlice with your finger through each bloop to chop it!",
           "es": "CONTROLES:\n¡Desliza el dedo por cada ingrediente para trocearlo!",
           "de": "STEUERUNG:\nFahr mit dem Finger durch die Zutaten, um sie zu zerteilen!",
           "it": "COMANDI:\nScorri il dito su ciascun ingrediente per tagliarlo!",
@@ -84,7 +84,7 @@
         },
         {
           "-id": "Controls_pc_textKey",
-          "en": "CONTROLS:\nHold left mouse button and slice through each ingredient to chop it!",
+          "en": "CONTROLS:\nHold left mouse button and slice through each bloop to chop it!",
           "es": "CONTROLES:\nMantén pulsado el botón izquierdo del ratón y pasa el cursor por cada ingrediente para trocearlo.",
           "de": "STEUERUNG:\nHalte die linke Maustaste gedrückt und zerschneide jede Zutat!",
           "it": "COMANDI:\nTieni premuto il pulsante sinistro del mouse e scorri attraverso gli ingredienti per tagliarli!",
@@ -134,7 +134,7 @@
         },
         {
           "-id": "TrialModeInfoKey",
-          "en": "DON'T LET 3 INGREDIENTS DROP!",
+          "en": "DON'T LET 3 BLOOPS DROP!",
           "es": "!NO DEJES QUE SE TE CAIGAN 3 INGREDIENTES!",
           "de": "DIR DÜRFEN KEINE 3 ZUTATEN AUF DEN BODEN FALLEN!",
           "it": "NON FAR CADERE 3 INGREDIENTI!",
@@ -144,7 +144,7 @@
         },
         {
           "-id": "QueueModeInfoKey",
-          "en": "GRADUALLY SLICE INGREDIENTS ON THE PIPELINE",
+          "en": "GRADUALLY SLICE BLOOPS ON THE PIPELINE",
           "es": "TROCEA LOS INGREDIENTES GRADUALMENTE",
           "de": "SCHNEIDE DIE ZUTATEN AUF DEM BAND DER REIHE NACH",
           "it": "TAGLIA GLI INGREDIENTI GRADUALMENTE",

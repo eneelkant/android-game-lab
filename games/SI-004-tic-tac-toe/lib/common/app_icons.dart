@@ -1,16 +1,16 @@
 abstract class AppIcons {
   static final String mazeIcon = _getPng('maze_icon');
   static final String appLogo = _getPng('app_logo');
-  static final String doraIcon = _getSvg('dora');
+  static final String doraIcon = _getPng('bloopiverse/tiko');
   static final String google = _getSvg('google');
   static final String apple = _getSvg('apple');
   static final String emailLogin = _getSvg('email_login');
   static final String guestLogin = _getSvg('guest_login');
   static final String coin = _getPng('coin');
-  static final String dora1 = _getSvg('dora_1');
-  static final String dora2 = _getSvg('dora_2');
-  static final String dora3 = _getSvg('dora_3');
-  static final String dora4 = _getSvg('dora_4');
+  static final String dora1 = _getPng('bloopiverse/tiko_1');
+  static final String dora2 = _getPng('bloopiverse/tiko_2');
+  static final String dora3 = _getPng('bloopiverse/tiko_3');
+  static final String dora4 = _getPng('bloopiverse/tiko_4');
   static final String versus = _getSvg('versus');
   static final String clock = _getSvg('clock');
   static final String incrementCoin = _getSvg('increment_coin');

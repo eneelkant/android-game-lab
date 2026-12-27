@@ -4,7 +4,7 @@ import 'package:tic_tac_toe/data/models/more_game_model.dart';
 import 'package:tic_tac_toe/data/models/skin/skin_model.dart';
 
 class AppSettings {
-  static const String appName = 'TicTacToe';
+  static const String appName = 'Markline';
 
   /// Public privacy policy hosted on GitHub Pages.
   static const String privacyPolicyUrl = 'https://eneelkant.github.io/android-game-lab/privacy/si-004-markline.html';
@@ -82,7 +82,7 @@ class AppSettings {
   static List<Skin> skins = [
     Skin(
       id: 'cross',
-      name: 'Dora Cross',
+      name: 'Bloop Classic',
       skinX: 'default_cross',
       skinO: 'default_circle',
       selectedStatus: 'active',
@@ -90,56 +90,56 @@ class AppSettings {
     ),
     Skin(
       id: 'enhance',
-      name: 'Dora Enhance',
+      name: 'Bloop Enhance',
       skinX: 'enhance_plus',
       skinO: 'default_circle',
       price: skinPrice,
     ),
     Skin(
       id: 'box',
-      name: 'Dora Box',
+      name: 'Bloop Box',
       skinX: 'box',
       skinO: 'default_circle',
       price: skinPrice,
     ),
     Skin(
       id: 'pentagon',
-      name: 'Dora Pentagon',
+      name: 'Bloop Pentagon',
       skinX: 'pentagon',
       skinO: 'default_circle',
       price: skinPrice,
     ),
     Skin(
       id: 'hex',
-      name: 'Dora Hex',
+      name: 'Bloop Hex',
       skinX: 'hex',
       skinO: 'default_circle',
       price: skinPrice,
     ),
     Skin(
       id: 'shield',
-      name: 'Dora Shield',
+      name: 'Bloop Shield',
       skinX: 'shield',
       skinO: 'default_circle',
       price: skinPrice,
     ),
     Skin(
       id: 'pyramid',
-      name: 'Dora Pyramid',
+      name: 'Bloop Pyramid',
       skinX: 'pyramid',
       skinO: 'default_circle',
       price: skinPrice,
     ),
     Skin(
       id: 'crystal',
-      name: 'Dora Crystal',
+      name: 'Bloop Crystal',
       skinX: 'crystal',
       skinO: 'default_circle',
       price: skinPrice,
     ),
     Skin(
       id: 'offer',
-      name: 'Dora Offer',
+      name: 'Bloop Offer',
       skinX: 'default_cross',
       skinO: 'default_circle',
       price: 0,

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Game</string>
+    <string name="app_name">Bloop Run</string>
 
     <bool name="is_testing">true</bool>
 
@@ -17,7 +17,7 @@
         <string name="privacy_policy">Privacy Policy</string>
         <string name="privacy_email">gradlecode@outlook.com</string>
 
-    <string name="share_description">Try this new game</string>
+    <string name="share_description">Run with Tiko in Bloop Run — a Bloopiverse adventure!</string>
 
     <bool name="full_screen">true</bool>
     <string name="image_content">image</string>

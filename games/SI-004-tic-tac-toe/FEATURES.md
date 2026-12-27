@@ -5,7 +5,7 @@ A cross‑platform **Flutter** Tic‑Tac‑Toe game with offline AI play, local 
 - **App name:** TicTacToe (`tic_tac_toe`)
 - **Flutter SDK:** `^3.6.0`
 - **Orientation:** Portrait only
-- **Mascot:** *Dora*, the clever fox (the AI opponent and brand character)
+- **Mascot:** *Tiko*, the Bloopiverse monster (the AI opponent and brand character)
 
 ---
 
@@ -37,7 +37,7 @@ TicTacToe is a competitive twist on classic Tic‑Tac‑Toe. Beyond the standard
 
 | Mode | Opponent | Network | Stakes |
 |------|----------|---------|--------|
-| **Offline Play** | Dora AI | Local | None |
+| **Offline Play** | Tiko AI | Local | None |
 | **Pass N Play** | Local friend | Local | None |
 | **Random Play** | Real player (matchmade) | Online (Firebase RTDB) | Coins (2× pot) |
 
@@ -83,7 +83,7 @@ The **Home screen** (`home_screen.dart`) is the hub. Its app bar shows:
 
 The body presents the three **game‑mode cards**:
 
-1. **Offline Play** — "Play with The Clever Fox Dora"
+1. **Offline Play** — "Play with The Bloopiverse monster Tiko"
 2. **Random Play** — "Find your Match Around the World"
 3. **Pass N Play** — "Pass N Play With your Friend"
 
@@ -97,11 +97,11 @@ Routing is centralized in `AppRoutes` (`routes.dart`) using a custom `GradientRo
 
 All three modes share the same abstract `Game` engine (see [§5](#5-core-game-engine)) and differ only in how opponents and moves are handled.
 
-### 4.1 Offline Play (vs. Dora AI) — `offline_game.dart`
+### 4.1 Offline Play (vs. Tiko AI) — `offline_game.dart`
 
-- The human is **"You"**; the AI opponent is **"Dora"**.
-- The starting player is decided by a random coin toss. If Dora wins the toss she opens automatically.
-- Dora "thinks" for a randomized short delay (up to ~9 seconds) before moving, for a natural feel.
+- The human is **"You"**; the AI opponent is **"Tiko"**.
+- The starting player is decided by a random coin toss. If Tiko wins the toss she opens automatically.
+- Tiko "thinks" for a randomized short delay (up to ~9 seconds) before moving, for a natural feel.
 - **Selection flow:** choose number of rounds → choose board size.
 
 ### 4.2 Pass N Play (local two‑player) — `pass_n_play.dart`
@@ -130,7 +130,7 @@ The abstract `Game` class (`core/game_logic/game.dart`) implements all shared ru
 - **Lifecycle hooks** — `onGameStart`, `onUpdate`, `onGameOver`, `onGameDraw`, `onDispose` are overridden per mode.
 - **Multi‑round support** (`setNextRound`) — regenerates the board for the next round.
 
-### The Dora AI (`dora_ai.dart`)
+### The Tiko AI (`dora_ai.dart`)
 
 A fast, heuristic (non‑minimax) opponent that picks moves by priority:
 
@@ -348,7 +348,7 @@ The profile pulls live stats from the user node: **username, avatar, coins, scor
 
 ```
 core/
-  game_logic/    game engine, Dora AI, mode implementations
+  game_logic/    game engine, Tiko AI, mode implementations
   services/      Firebase data service, login providers
   routes/        centralized routing
   theme/         colors, font sizes
