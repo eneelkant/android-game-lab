@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "35348409332",
+    "firebase_url": "https://tictact-a37a5-default-rtdb.firebaseio.com",
+    "project_id": "tictact-a37a5",
+    "storage_bucket": "tictact-a37a5.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35348409332:android:68d698d2fd25d46ed767a1",
+        "android_client_info": {
+          "package_name": "com.tictac.wrteam.TicTacToe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW38ZiAGa5hUUcQ4NqBfDebniS2_aqCjU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
