@@ -1,4 +1,3 @@
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -22,6 +21,7 @@ import 'package:tic_tac_toe/screens/settings/widgets/delete_account_confirm_dial
 import 'package:tic_tac_toe/screens/settings/widgets/logout_confirm_dialog.dart';
 import 'package:tic_tac_toe/screens/settings/widgets/profile_card.dart';
 import 'package:tic_tac_toe/screens/settings/widgets/sound_toggle_card.dart';
+import 'package:tic_tac_toe/common/platform_info.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -141,7 +141,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   String get _storeUrl =>
-      Platform.isIOS ? AppLinks.appStoreUrl : AppLinks.playStoreUrl;
+      PlatformInfo.isIOS ? AppLinks.appStoreUrl : AppLinks.playStoreUrl;
 
   Future<void> _rateUs(BuildContext context) async {
     await launchUrl(Uri.parse(_storeUrl), mode: LaunchMode.externalApplication);

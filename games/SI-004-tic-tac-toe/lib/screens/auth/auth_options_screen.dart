@@ -1,4 +1,3 @@
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -13,6 +12,7 @@ import 'package:tic_tac_toe/core/services/login/apple_login.dart';
 import 'package:tic_tac_toe/core/services/login/google_login.dart';
 import 'package:tic_tac_toe/core/theme/colors.dart';
 import 'package:tic_tac_toe/data/bloc/authentication/authentication_bloc.dart';
+import 'package:tic_tac_toe/common/platform_info.dart';
 
 class AuthOptionsScreen extends StatefulWidget {
   final bool hideGuestOption;
@@ -89,7 +89,7 @@ class _AuthOptionsScreenState extends State<AuthOptionsScreen> {
                             title: context.tr('signInWithGoogle')),
                         // Apple only: Sign in with Google without an Apple
                         // equivalent fails App Store review (Guideline 4.8).
-                        if (Platform.isIOS)
+                        if (PlatformInfo.isIOS)
                           buildButton(context,
                               icon: AppIcons.apple,
                               iconColor: AppColors.white,

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:tic_tac_toe/constants/ad_config.dart';
@@ -22,7 +23,10 @@ class _BannerAdWidgetState extends State<BannerAdWidget> {
   void didChangeDependencies() {
     super.didChangeDependencies();
 
-    if (AdConfig.bannerAdEnabled && AdConfig.adProvider == AdProviderType.google && !_loadRequested) {
+    if (!kIsWeb &&
+        AdConfig.bannerAdEnabled &&
+        AdConfig.adProvider == AdProviderType.google &&
+        !_loadRequested) {
       _loadRequested = true;
       _loadGoogleBanner();
     }
@@ -70,7 +74,7 @@ class _BannerAdWidgetState extends State<BannerAdWidget> {
 
   @override
   Widget build(BuildContext context) {
-    if (!AdConfig.bannerAdEnabled) return const SizedBox.shrink();
+    if (kIsWeb || !AdConfig.bannerAdEnabled) return const SizedBox.shrink();
 
     if (AdConfig.adProvider == AdProviderType.google) {
       final size = _adSize;

@@ -1,4 +1,3 @@
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -12,6 +11,7 @@ import 'package:tic_tac_toe/common/widgets/inner_shadow.dart';
 import 'package:tic_tac_toe/core/routes/routes.dart';
 import 'package:tic_tac_toe/core/theme/colors.dart';
 import 'package:tic_tac_toe/data/bloc/authentication/authentication_bloc.dart';
+import 'package:tic_tac_toe/common/platform_info.dart';
 
 /// Avatar / coin balance / leaderboard row shared by [HomeScreen] and any
 /// other screen (e.g. HowToPlayScreen) that reuses the home app bar.
@@ -27,7 +27,7 @@ class HomeTopBar extends StatelessWidget implements PreferredSizeWidget {
     final isGuest = auth.isGuest;
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16)
-          .copyWith(top: Platform.isIOS ? 30 : 0),
+          .copyWith(top: PlatformInfo.isIOS ? 30 : 0),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.start,
         crossAxisAlignment: CrossAxisAlignment.center,
