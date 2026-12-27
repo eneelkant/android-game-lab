@@ -101,7 +101,7 @@ All three modes share the same abstract `Game` engine (see [§5](#5-core-game-en
 
 - The human is **"You"**; the AI opponent is **"Tiko"**.
 - The starting player is decided by a random coin toss. If Tiko wins the toss she opens automatically.
-- Tiko "thinks" for a randomized short delay (up to ~9 seconds) before moving, for a natural feel.
+- Tiko "thinks" for a randomized short delay (1–3 seconds) before moving, for a natural feel without long stalls.
 - **Selection flow:** choose number of rounds → choose board size.
 
 ### 4.2 Pass N Play (local two‑player) — `pass_n_play.dart`

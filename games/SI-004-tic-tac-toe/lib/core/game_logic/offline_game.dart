@@ -19,7 +19,9 @@ class OfflineGame extends Game {
   /// Chosen by the player before the match; controls how sharply Dora plays.
   final Difficulty difficulty;
   final TicTacToeAI ai = TicTacToeAI();
-  final int kDoraThinkMaxTime = 9;
+  /// Upper bound (exclusive for [Random.nextInt]) for Tiko's "thinking" pause.
+  /// Kept at 3s so offline matches feel responsive without changing AI quality.
+  final int kDoraThinkMaxTime = 3;
   @override
   void onGameStart() async {
     super.onGameStart();
@@ -75,8 +77,9 @@ class OfflineGame extends Game {
         settings.boardSize,
         difficulty: difficulty);
 
+    // 1–3 seconds: never instant (0), never the old ~8s stall.
     await Future.delayed(
-        Duration(seconds: Random().nextInt(kDoraThinkMaxTime)));
+        Duration(seconds: 1 + Random().nextInt(kDoraThinkMaxTime)));
 
     final int row = position ~/ settings.boardSize;
     final int column = position % settings.boardSize;
