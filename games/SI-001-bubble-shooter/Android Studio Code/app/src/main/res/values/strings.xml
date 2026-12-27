@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name">Bubble Reward</string>
+    <string name="app_name">Bloop Pop</string>
 
-    <string name="nameone" translatable="false">Bubble</string>
-    <string name="nametwo" translatable="false"> Reward</string>
+    <string name="nameone" translatable="false">Bloop</string>
+    <string name="nametwo" translatable="false"> Pop</string>
 
     <!--Admob-->
     <string name="admob_app_ads_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
