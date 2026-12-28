@@ -71,6 +71,7 @@ flutter:
     - assets/svg/
     - assets/svg/skins/
     - assets/png/
+    - assets/png/bloopiverse/
     - assets/fonts/
     - assets/languages/
     - assets/music/

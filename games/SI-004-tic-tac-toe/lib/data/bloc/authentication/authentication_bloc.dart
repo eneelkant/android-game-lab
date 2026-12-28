@@ -2,7 +2,9 @@ import 'dart:async';
 
 import 'package:bloc/bloc.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:tic_tac_toe/common/app_icons.dart';
 import 'package:tic_tac_toe/common/enums.dart';
 import 'package:tic_tac_toe/common/local_storage.dart';
 import 'package:tic_tac_toe/core/services/firebase_service.dart';
@@ -19,6 +21,18 @@ class AuthenticationBloc
     extends Bloc<AuthenticationEvent, AuthenticationState> {
   AuthenticationBloc() : super(UnAuthorizedState()) {
     on<CheckAuthenticationEvent>((event, emit) async {
+      // Web builds have no Firebase initialised — emit a demo guest state so
+      // the home screen and offline game can be tested without auth.
+      if (kIsWeb) {
+        emit(AuthenticatedAsGuestState(UserModel(
+          username: 'WebGuest',
+          userId: 'web-demo-user',
+          profilePic: AppIcons.guest,
+          type: 'GUEST',
+        )));
+        return;
+      }
+
       // Firebase restores a persisted session asynchronously, so `currentUser`
       // can still be null at this point. Wait for the first auth-state event
       // before trusting the local flags — otherwise reading the user's uid

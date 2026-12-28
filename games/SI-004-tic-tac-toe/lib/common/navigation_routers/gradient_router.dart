@@ -1,8 +1,8 @@
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:tic_tac_toe/common/app_icons.dart';
 import 'package:tic_tac_toe/core/theme/colors.dart';
+import 'package:tic_tac_toe/common/platform_info.dart';
 
 class GradientRouter extends PageRoute<void> {
   final bool? barrierDismiss;
@@ -60,7 +60,7 @@ class GradientRouter extends PageRoute<void> {
           ],
         ));
 
-    if (Platform.isIOS) {
+    if (PlatformInfo.isIOS) {
       final PageTransitionsTheme theme = Theme.of(context).pageTransitionsTheme;
 
       return theme.buildTransitions(

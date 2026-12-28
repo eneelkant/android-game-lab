@@ -17,10 +17,9 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      // Lab preview/CI: reuse the Android Firebase app config so Flutter web
+      // can boot without a separate web app registration.
+      return android;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:

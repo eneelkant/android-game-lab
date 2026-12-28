@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -25,6 +24,7 @@ import 'package:tic_tac_toe/data/models/game/matrix_size_model.dart';
 import 'package:tic_tac_toe/data/models/game/player_model.dart';
 import 'package:tic_tac_toe/data/models/user/user_model.dart';
 import 'package:tic_tac_toe/constants/settings.dart';
+import 'package:tic_tac_toe/common/platform_info.dart';
 
 class ConnectionScreen extends StatefulWidget {
   final MatrixSize size;
@@ -165,7 +165,7 @@ class _ConnectionScreenState extends State<ConnectionScreen> {
           width: context.screenWidth,
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16)
-                .copyWith(top: Platform.isIOS ? 30 : 0),
+                .copyWith(top: PlatformInfo.isIOS ? 30 : 0),
             child: Column(
               children: [
                 SizedBox(

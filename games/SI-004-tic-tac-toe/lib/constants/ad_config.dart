@@ -1,4 +1,4 @@
-import 'dart:io';
+import 'package:tic_tac_toe/common/platform_info.dart';
 
 /// Ad-network and IAP tuning. Ported from the pre-redesign shop screen.
 enum AdProviderType {
@@ -22,44 +22,44 @@ class AdConfig {
 
   /// AdMob test rewarded ad unit id — replace with a real ad unit id before release.
   static String get rewardedAdID {
-    if (Platform.isAndroid) return "ca-app-pub-3940256099942544/5224354917";
-    if (Platform.isIOS) return "ca-app-pub-3940256099942544/1712485313";
+    if (PlatformInfo.isAndroid) return "ca-app-pub-3940256099942544/5224354917";
+    if (PlatformInfo.isIOS) return "ca-app-pub-3940256099942544/1712485313";
     return '';
   }
 
   /// AdMob test interstitial ad unit id — replace with a real ad unit id before release.
   static String get interstitialAdID {
-    if (Platform.isAndroid) return "ca-app-pub-3940256099942544/1033173712";
-    if (Platform.isIOS) return "ca-app-pub-3940256099942544/4411468910";
+    if (PlatformInfo.isAndroid) return "ca-app-pub-3940256099942544/1033173712";
+    if (PlatformInfo.isIOS) return "ca-app-pub-3940256099942544/4411468910";
     return '';
   }
 
   /// AdMob test banner ad unit id (platform-specific) — replace with real ad
   /// unit ids before release.
   static String get bannerAdID {
-    if (Platform.isAndroid) return "ca-app-pub-3940256099942544/6300978111";
-    if (Platform.isIOS) return "ca-app-pub-3940256099942544/2934735716";
+    if (PlatformInfo.isAndroid) return "ca-app-pub-3940256099942544/6300978111";
+    if (PlatformInfo.isIOS) return "ca-app-pub-3940256099942544/2934735716";
     return '';
   }
 
   /// Unity Ads test game id — replace with a real game id before release.
-  static final String unityGameId = Platform.isAndroid ? '4839511' : '4839510';
+  static final String unityGameId = PlatformInfo.isAndroid ? '4839511' : '4839510';
 
   static String get unityRewardedPlacementId {
-    if (Platform.isAndroid) return 'Rewarded_Android';
-    if (Platform.isIOS) return 'Rewarded_iOS';
+    if (PlatformInfo.isAndroid) return 'Rewarded_Android';
+    if (PlatformInfo.isIOS) return 'Rewarded_iOS';
     return '';
   }
 
   static String get unityInterstitialPlacementId {
-    if (Platform.isAndroid) return 'Interstitial_Android';
-    if (Platform.isIOS) return 'Interstitial_iOS';
+    if (PlatformInfo.isAndroid) return 'Interstitial_Android';
+    if (PlatformInfo.isIOS) return 'Interstitial_iOS';
     return '';
   }
 
   static String get unityBannerPlacementId {
-    if (Platform.isAndroid) return 'Banner_Android';
-    if (Platform.isIOS) return 'Banner_iOS';
+    if (PlatformInfo.isAndroid) return 'Banner_Android';
+    if (PlatformInfo.isIOS) return 'Banner_iOS';
     return '';
   }
 

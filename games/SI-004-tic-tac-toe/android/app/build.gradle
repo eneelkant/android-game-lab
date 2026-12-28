@@ -17,7 +17,8 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "com.tictac.wrteam.TicTacToe"
-    compileSdk = flutter.compileSdkVersion
+    // AGP 9.x / androidx.lifecycle 2.11 require API 37+.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

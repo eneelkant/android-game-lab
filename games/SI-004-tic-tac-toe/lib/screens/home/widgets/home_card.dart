@@ -57,15 +57,24 @@ class _HomeCardState extends State<HomeCard> {
         ),
         child: Transform.flip(
           flipX: visualFlip,
-          child: Row(
-            children: [
-              if (widget.reverse) buildContent(),
-              CustomImage(
-                widget.image,
-                fit: BoxFit.contain,
+          child: Material(
+            color: Colors.transparent,
+            child: InkWell(
+              onTap: widget.onTap,
+              child: Row(
+                children: [
+                  if (widget.reverse) buildContent(),
+                  SizedBox(
+                    width: context.screenWidth * 0.42,
+                    child: CustomImage(
+                      widget.image,
+                      fit: BoxFit.contain,
+                    ),
+                  ),
+                  if (!widget.reverse) buildContent()
+                ],
               ),
-              if (!widget.reverse) buildContent()
-            ],
+            ),
           ),
         ),
       ),
@@ -75,7 +84,7 @@ class _HomeCardState extends State<HomeCard> {
   Widget buildContent() {
     return Expanded(
       child: Padding(
-        padding: EdgeInsets.fromLTRB(24, 64, 24, 14),
+        padding: EdgeInsets.fromLTRB(16, 48, 16, 14),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           spacing: 2,

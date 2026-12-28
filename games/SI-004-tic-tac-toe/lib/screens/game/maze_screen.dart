@@ -1,4 +1,3 @@
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -26,6 +25,7 @@ import 'package:tic_tac_toe/screens/game/widgets/line_animation.dart';
 import 'package:tic_tac_toe/screens/game/widgets/next_round_dialog.dart';
 import 'package:tic_tac_toe/screens/game/widgets/players_profile_widget.dart';
 import 'package:tic_tac_toe/screens/game/widgets/tile_box_widget.dart';
+import 'package:tic_tac_toe/common/platform_info.dart';
 
 class MazeScreen extends StatefulWidget {
   final Game game;
@@ -301,7 +301,7 @@ class _MazeScreenState extends State<MazeScreen>
             builder: (context, state) {
               return Padding(
                 padding: const EdgeInsets.all(16.0)
-                    .copyWith(top: Platform.isIOS ? 30 : 0),
+                    .copyWith(top: PlatformInfo.isIOS ? 30 : 0),
                 child: Column(
                   children: [
                     SizedBox(

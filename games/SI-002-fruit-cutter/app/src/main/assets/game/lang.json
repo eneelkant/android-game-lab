@@ -54,43 +54,43 @@
         },
         {
           "-id": "GameGoalKey",
-          "en": "GOAL OF THE GAME:\nSLICE ALL INGREDIENTS!",
-          "es": "!EL OBJETIVO DEL JUEGO CONSISTE EN TROCEAR TODOS LOS INGREDIENTES!",
-          "de": "DAS ZIEL DES SPIELS:\nSCHNEIDE ALLE ZUTATEN!",
-          "it": "OBIETTIVO DEL GIOCO:\nTAGLIA TUTTI GLI INGREDIENTI!",
-          "fr": "BUT DU JEU:\nTRANCHER TOUS LES INGRÉDIENTS!",
-          "br": "OBJETIVO DO JOGO:\nCORTE TODOS OS INGREDIENTES!",
-          "ru": "ЦЕЛЬ ИГРЫ: НАРЕЖЬТЕ ВСЕ ИНГРЕДИЕНТЫ!"
+          "en": "GOAL OF THE GAME:\nSLICE ALL THE BLOOPS!",
+          "es": "!EL OBJETIVO DEL JUEGO CONSISTE EN TROCEAR TODOS LOS BLOOPS!",
+          "de": "DAS ZIEL DES SPIELS:\nSCHNEIDE ALLE BLOOPS!",
+          "it": "OBIETTIVO DEL GIOCO:\nTAGLIA TUTTI GLI BLOOPS!",
+          "fr": "BUT DU JEU:\nTRANCHER TOUS LES BLOOPS!",
+          "br": "OBJETIVO DO JOGO:\nCORTE TODOS OS BLOOPS!",
+          "ru": "ЦЕЛЬ ИГРЫ: НАРЕЖЬТЕ ВСЕ БЛОПЫ!"
         },
         {
           "-id": "Instructions_textKey",
-          "en": "PUSH THE LIMIT IN ENDLESS ARCADE MODE. DON'T MISS ANY SHINY BONUS INGREDIENTS.\n\nIN TRIAL MODE KEEP PLAYING AS LONG AS YOU DON’T DROP 3 INGREDIENTS. OTHERWISE THE GAME ENDS.\n\nIN QUEUE MODE, SLICE ONLY INGREDIENTS THAT ARE ON THE LEFTMOST SIDE OF THE CONVEYOR BELT.\n\nCAN YOU GET THE GOLDEN CUP?\nBUT REMEMBER, ANYTHING YOU DO, DON'T SLICE THE BOMB!",
-          "es": "SUPERA LOS LÍMITES EN EL MODO ARCADE INFINITO. !QUE NO SE TE ESCAPE NINGÚN INGREDIENTE BRILLANTE!\n\nEN EL MODO PRUEBA, EL JUEGO CONTINÚA SIEMPRE Y CUANDO NO SE TE CAIGAN 3 INGREDIENTES, EN CUYO CASO LA PARTIDA CONCLUIRÁ.\n\nEN EL MODO COLA, DEBES TROCEAR SOLAMENTE LOS INGREDIENTES SITUADOS A LA IZQUIERDA DE LA CINTA TRANSPORTADORA.\n\n?PODRÁS HACERTE CON LA COPA DE ORO?\nY RECUERDA, HAGAS LO QUE HAGAS, !NO TROCEES LA BOMBA!",
-          "de": "SPIELE IM UNENDLICHEN ARKADENMODUS SO LANGE DU KANNST. LASS DIR KEINE DER FUNKELNDEN BONUSZUTATEN ENTWISCHEN.\n\nIM VERSUCHSMODUS KANNST DU SO LANGE SPIELEN WIE DU WILLST. WENN DIR 3 ZUTATEN AUF DEN BODEN FALLEN, IST DAS SPIEL JEDOCH BEENDET.\n\nIM REIHENMODUS DARFST DU NUR DIE ZUTATEN GANZ LINKS AUF DEM BAND SCHNEIDEN.\n\nKANNST DU DIR DEN GOLDPOKAL SICHERN?\nACHTE UNBEDINGT DARAUF, NICHT IN DIE BOMBEN ZU SCHNEIDEN!",
-          "it": "SUPERA I TUOI LIMITI NELLA MODALITA ARCADE INFINITA. NON PERDERTI GLI SCINTILLANTI INGREDIENTI BONUS.\n\nNELLA MODALITA SFIDA, CONTINUA A GIOCARE FINCHÉ NON FAI CADERE 3 INGREDIENTI. QUANDO ACCADE, LA PARTITA FINISCE.\n\nNELLA MODALITA CODA, AFFETTA SOLO GLI INGREDIENTI CHE SONO SUL LATO ESTREMO SINISTRO DEL NASTRO TRASPORTATORE.\n\nRIUSCIRAI A OTTENERE LA COPPA D'ORO?\nMA RICORDA: QUALUNQUE COSA TU FACCIA, NON TAGLIARE LA BOMBA!",
-          "fr": "REPOUSSEZ LES LIMITES EN MODE ARCADE INFINI. NE MANQUEZ AUCUN INGRÉDIENT BONUS BRILLANT.\n\nEN MODE ENTRAÎNEMENT, VOUS POUVEZ CONTINUER DE JOUER TANT QUE VOUS N'AVEZ PAS FAIT TOMBER 3 INGRÉDIENTS. SINON LA PARTIE EST TERMINÉE.\n\nEN MODE FILE D'ATTENTE, NE TRANCHEZ QUE LES INGRÉDIENTS QUI SE TROUVENT LE PLUS A GAUCHE DU TAPIS ROULANT.\n\nPOUVEZ-VOUS REMPORTER LA COUPE D'OR?\nQUOI QU'IL EN SOIT, ATTENTION A NE PAS TRANCHER LA BOMBE!",
-          "br": "PASSE DO LIMITE NO MODO ARCADE INFINITO. NAO PERCA NENHUM INGREDIENTE BRILHANTE DE BÔNUS.\n\nNO MODO AVALIAÇAO, CONTINUE A JOGAR DESDE QUE NAO DEIXE CAIR 3 INGREDIENTES. CASO CONTRÁRIO, O JOGO TERMINA.\n\nNO MODO FILA, CORTE APENAS INGREDIENTES QUE ESTAO MAIS A ESQUERDA DA CORREIA TRANSPORTADORA.\n\nVOCE CONSEGUE OBTER O TROFÉU DE OURO?\nMAS LEMBRE-SE, NAO IMPORTA O QUE FIZER, NAO CORTE A BOMBA!",
-          "ru": "ЛИМИТИРОВАННОЕ КОЛИЧЕСТВО НАЖАТИЙ В РЕЖИМЕ БЕСКОНЕЧНОЙ АРКАДЫ. НЕ ПРОПУСКАЙТЕ БОНУСНЫЕ ИНГРЕДИЕНТЫ.\n\nВ РЕЖИМЕ “ИСПЫТАНИЕ” ПРОДОЛЖАЙТЕ ИГРАТЬ КАК МОЖНО ДОЛЬШЕ И НЕ ДОПУСТИТЕ ПАДЕНИЮ 3 ИНГРЕДИЕНТОВ. В ПРОТИВНОМ СЛУЧАЕ ИГРА ЗАКОНЧИТЬСЯ.\n\nВ РЕЖИМЕ ОЧЕРЕДЬ НАРЕЗАЙТЕ ТОЛЬКО ИНГРЕДИЕНТЫ, КОТОРЫЕ НАХОДЯТСЯ НА ЛЕВОЙ СТОРОНЕ КОНВЕЙЕРНОЙ ЛЕНТЫ.\n\nВЫ МОЖЕТЕ ПОЛУЧИТЬ ЗОЛОТОЙ КУБОК?\nНО ПОМНИТЕ ОДНО, НЕ В КОЕМ СЛУЧАИ НЕ РАЗРЕЗАЙТЕ БОМБУ!"
+          "en": "PUSH THE LIMIT IN ENDLESS ARCADE MODE. DON'T MISS ANY SHINY BONUS BLOOPS.\n\nIN TRIAL MODE KEEP PLAYING AS LONG AS YOU DON'T DROP 3 BLOOPS. OTHERWISE THE GAME ENDS.\n\nIN QUEUE MODE, SLICE ONLY BLOOPS THAT ARE ON THE LEFTMOST SIDE OF THE CONVEYOR BELT.\n\nCAN YOU GET THE GOLDEN CUP?\nBUT REMEMBER, ANYTHING YOU DO, DON'T SLICE THE BOMB!",
+          "es": "SUPERA LOS LÍMITES EN EL MODO ARCADE INFINITO. ¡QUE NO SE TE ESCAPE NINGÚN BLOOP BRILLANTE!\n\nEN EL MODO PRUEBA, EL JUEGO CONTINÚA SIEMPRE Y CUANDO NO SE TE CAIGAN 3 BLOOPS, EN CUYO CASO LA PARTIDA CONCLUIRÁ.\n\nEN EL MODO COLA, DEBES TROCEAR SOLAMENTE LOS BLOOPS SITUADOS A LA IZQUIERDA DE LA CINTA TRANSPORTADORA.\n\n¿PODRÁS HACERTE CON LA COPA DE ORO?\nY RECUERDA, HAGAS LO QUE HAGAS, ¡NO TROCEES LA BOMBA!",
+          "de": "SPIELE IM UNENDLICHEN ARKADENMODUS SO LANGE DU KANNST. LASS DIR KEINE DER FUNKELNDEN BONUS-BLOOPS ENTWISCHEN.\n\nIM VERSUCHSMODUS KANNST DU SO LANGE SPIELEN WIE DU WILLST. WENN DIR 3 BLOOPS AUF DEN BODEN FALLEN, IST DAS SPIEL JEDOCH BEENDET.\n\nIM REIHENMODUS DARFST DU NUR DIE BLOOPS GANZ LINKS AUF DEM BAND SCHNEIDEN.\n\nKANNST DU DIR DEN GOLDPOKAL SICHERN?\nACHTE UNBEDINGT DARAUF, NICHT IN DIE BOMBEN ZU SCHNEIDEN!",
+          "it": "SUPERA I TUOI LIMITI NELLA MODALITA ARCADE INFINITA. NON PERDERTI GLI SCINTILLANTI bloops BONUS.\n\nNELLA MODALITA SFIDA, CONTINUA A GIOCARE FINCHÉ NON FAI CADERE 3 bloops. QUANDO ACCADE, LA PARTITA FINISCE.\n\nNELLA MODALITA CODA, AFFETTA SOLO GLI bloops CHE SONO SUL LATO ESTREMO SINISTRO DEL NASTRO TRASPORTATORE.\n\nRIUSCIRAI A OTTENERE LA COPPA D'ORO?\nMA RICORDA: QUALUNQUE COSA TU FACCIA, NON TAGLIARE LA BOMBA!",
+          "fr": "REPOUSSEZ LES LIMITES EN MODE ARCADE INFINI. NE MANQUEZ AUCUN bloop BONUS BRILLANT.\n\nEN MODE ENTRAÎNEMENT, VOUS POUVEZ CONTINUER DE JOUER TANT QUE VOUS N'AVEZ PAS FAIT TOMBER 3 bloops. SINON LA PARTIE EST TERMINÉE.\n\nEN MODE FILE D'ATTENTE, NE TRANCHEZ QUE LES bloops QUI SE TROUVENT LE PLUS A GAUCHE DU TAPIS ROULANT.\n\nPOUVEZ-VOUS REMPORTER LA COUPE D'OR?\nQUOI QU'IL EN SOIT, ATTENTION A NE PAS TRANCHER LA BOMBE!",
+          "br": "PASSE DO LIMITE NO MODO ARCADE INFINITO. NAO PERCA NENHUM bloop BRILHANTE DE BÔNUS.\n\nNO MODO AVALIAÇAO, CONTINUE A JOGAR DESDE QUE NAO DEIXE CAIR 3 bloops. CASO CONTRÁRIO, O JOGO TERMINA.\n\nNO MODO FILA, CORTE APENAS bloops QUE ESTAO MAIS A ESQUERDA DA CORREIA TRANSPORTADORA.\n\nVOCE CONSEGUE OBTER O TROFÉU DE OURO?\nMAS LEMBRE-SE, NAO IMPORTA O QUE FIZER, NAO CORTE A BOMBA!",
+          "ru": "ЛИМИТИРОВАННОЕ КОЛИЧЕСТВО НАЖАТИЙ В РЕЖИМЕ БЕСКОНЕЧНОЙ АРКАДЫ. НЕ ПРОПУСКАЙТЕ БОНУСНЫЕ блопы.\n\nВ РЕЖИМЕ “ИСПЫТАНИЕ” ПРОДОЛЖАЙТЕ ИГРАТЬ КАК МОЖНО ДОЛЬШЕ И НЕ ДОПУСТИТЕ ПАДЕНИЮ 3 блопов. В ПРОТИВНОМ СЛУЧАЕ ИГРА ЗАКОНЧИТЬСЯ.\n\nВ РЕЖИМЕ ОЧЕРЕДЬ НАРЕЗАЙТЕ ТОЛЬКО блопы, КОТОРЫЕ НАХОДЯТСЯ НА ЛЕВОЙ СТОРОНЕ КОНВЕЙЕРНОЙ ЛЕНТЫ.\n\nВЫ МОЖЕТЕ ПОЛУЧИТЬ ЗОЛОТОЙ КУБОК?\nНО ПОМНИТЕ ОДНО, НЕ В КОЕМ СЛУЧАИ НЕ РАЗРЕЗАЙТЕ БОМБУ!"
         },
         {
           "-id": "Controls_textKey",
-          "en": "CONTROLS:\nSlice with your finger through each ingredient to chop it!",
-          "es": "CONTROLES:\n¡Desliza el dedo por cada ingrediente para trocearlo!",
-          "de": "STEUERUNG:\nFahr mit dem Finger durch die Zutaten, um sie zu zerteilen!",
-          "it": "COMANDI:\nScorri il dito su ciascun ingrediente per tagliarlo!",
-          "fr": "COMMANDES:\nTranchez chaque ingrédient avec votre doigt pour le hacher !",
-          "br": "CONTROLES:\nFatie com seu dedo através de cada ingrediente para picá-lo!",
-          "ru": "УПРАВЛЕНИЕ:\nРазрезай каждый ингредиент пиццы, проводя по нему пальцем!"
+          "en": "CONTROLS:\nSlice with your finger through each bloop to chop it!",
+          "es": "CONTROLES:\n¡Desliza el dedo por cada bloop para trocearlo!",
+          "de": "STEUERUNG:\nFahr mit dem Finger durch die Bloops, um sie zu zerteilen!",
+          "it": "COMANDI:\nScorri il dito su ciascun bloop per tagliarlo!",
+          "fr": "COMMANDES:\nTranchez chaque bloop avec votre doigt pour le hacher !",
+          "br": "CONTROLES:\nFatie com seu dedo através de cada bloop para picá-lo!",
+          "ru": "УПРАВЛЕНИЕ:\nРазрезай каждый блоп, проводя по нему пальцем!"
         },
         {
           "-id": "Controls_pc_textKey",
-          "en": "CONTROLS:\nHold left mouse button and slice through each ingredient to chop it!",
-          "es": "CONTROLES:\nMantén pulsado el botón izquierdo del ratón y pasa el cursor por cada ingrediente para trocearlo.",
-          "de": "STEUERUNG:\nHalte die linke Maustaste gedrückt und zerschneide jede Zutat!",
-          "it": "COMANDI:\nTieni premuto il pulsante sinistro del mouse e scorri attraverso gli ingredienti per tagliarli!",
-          "fr": "COMMANDES:\nMaintenez le bouton gauche de la souris appuyé et tranchez chaque ingrédient !",
-          "br": "CONTROLES:\nSegure o botão esquerdo do mouse para cortar o ingrediente.",
-          "ru": "УПРАВЛЕНИЕ:\nУдерживайте левую кнопку мыши и нарезайте каждый ингредиент, нарубите их!"
+          "en": "CONTROLS:\nHold left mouse button and slice through each bloop to chop it!",
+          "es": "CONTROLES:\nMantén pulsado el botón izquierdo del ratón y pasa el cursor por cada bloop para trocearlo.",
+          "de": "STEUERUNG:\nHalte die linke Maustaste gedrückt und zerschneide jeden Bloop!",
+          "it": "COMANDI:\nTieni premuto il pulsante sinistro del mouse e scorri attraverso gli bloops per tagliarli!",
+          "fr": "COMMANDES:\nMaintenez le bouton gauche de la souris appuyé et tranchez chaque bloop !",
+          "br": "CONTROLES:\nSegure o botão esquerdo do mouse para cortar o bloop.",
+          "ru": "УПРАВЛЕНИЕ:\nУдерживайте левую кнопку мыши и нарезайте каждый блоп!"
         },
         {
           "-id": "PlayKey",
@@ -134,23 +134,23 @@
         },
         {
           "-id": "TrialModeInfoKey",
-          "en": "DON'T LET 3 INGREDIENTS DROP!",
-          "es": "!NO DEJES QUE SE TE CAIGAN 3 INGREDIENTES!",
-          "de": "DIR DÜRFEN KEINE 3 ZUTATEN AUF DEN BODEN FALLEN!",
-          "it": "NON FAR CADERE 3 INGREDIENTI!",
-          "fr": "NE LAISSEZ PAS TOMBER 3 INGRÉDIENTS!",
-          "br": "NAO DEIXE 3 INGREDIENTES CAÍREM!",
-          "ru": "НЕ УРОНИТЕ 3 ИНГРИДИЕНТА!"
+          "en": "DON'T LET 3 BLOOPS DROP!",
+          "es": "!NO DEJES QUE SE TE CAIGAN 3 BLOOPS!",
+          "de": "DIR DÜRFEN KEINE 3 BLOOPS AUF DEN BODEN FALLEN!",
+          "it": "NON FAR CADERE 3 BLOOPS!",
+          "fr": "NE LAISSEZ PAS TOMBER 3 BLOOPS!",
+          "br": "NAO DEIXE 3 BLOOPS CAÍREM!",
+          "ru": "НЕ УРОНИТЕ 3 БЛОПА!"
         },
         {
           "-id": "QueueModeInfoKey",
-          "en": "GRADUALLY SLICE INGREDIENTS ON THE PIPELINE",
-          "es": "TROCEA LOS INGREDIENTES GRADUALMENTE",
-          "de": "SCHNEIDE DIE ZUTATEN AUF DEM BAND DER REIHE NACH",
-          "it": "TAGLIA GLI INGREDIENTI GRADUALMENTE",
-          "fr": "DÉCOUPEZ LES INGRÉDIENTS GRADUELLEMENT",
-          "br": "CORTE GRADUALMENTE OS INGREDIENTES NA FILA",
-          "ru": "ИЗБЫТОЧНОЕ КОЛИЧЕСТВО ИНГРИДИЕНТОВ НА ЛЕНТЕ"
+          "en": "GRADUALLY SLICE BLOOPS ON THE PIPELINE",
+          "es": "TROCEA LOS BLOOPS GRADUALMENTE",
+          "de": "SCHNEIDE DIE BLOOPS AUF DEM BAND DER REIHE NACH",
+          "it": "TAGLIA GLI BLOOPS GRADUALMENTE",
+          "fr": "DÉCOUPEZ LES BLOOPS GRADUELLEMENT",
+          "br": "CORTE GRADUALMENTE OS BLOOPS NA FILA",
+          "ru": "ИЗБЫТОЧНОЕ КОЛИЧЕСТВО БЛОПОВ НА ЛЕНТЕ"
         },
         {
           "-id": "PauseKey",
